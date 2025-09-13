@@ -1,4 +1,4 @@
-# 📝 Assignment: Database Design and Normalization
+# 📝 Assignment: Database Design and Normalization by elijah
 
 ## 🎯 **Learning Objectives**
 * 🛠️ **Understand the principles of good database design** and **normalization**.
